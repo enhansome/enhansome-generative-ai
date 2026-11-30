@@ -44,10 +44,10 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Models
 
-* [Grok](https://grok.x.ai/) - An LLM by xAI with [open source](https://github.com/xai-org/grok-1) ⭐ 52,258 | 🐛 125 | 🌐 Python | 📅 2024-08-30 and open weights. #opensource
-* [Qwen](https://qwenlm.github.io/) - A series of LLMs independently developed by Alibaba Cloud. [#opensource](https://github.com/QwenLM/Qwen) ⭐ 22,090 | 🐛 42 | 🌐 Python | 📅 2026-03-05
-* [Kimi K2](https://github.com/moonshotai/Kimi-K2) ⭐ 11,128 | 🐛 75 | 📅 2026-01-21 - A series of open-source MoE language models by Moonshot AI for agentic tasks. #opensource
-* [GLM](https://github.com/zai-org/GLM-5) ⭐ 7,504 | 🐛 16 | 📅 2026-10-15 - A series of open-source MoE language models by Z.ai for agentic tasks. #opensource
+* [Grok](https://grok.x.ai/) - An LLM by xAI with [open source](https://github.com/xai-org/grok-1) ⭐ 52,257 | 🐛 125 | 🌐 Python | 📅 2024-08-30 and open weights. #opensource
+* [Qwen](https://qwenlm.github.io/) - A series of LLMs independently developed by Alibaba Cloud. [#opensource](https://github.com/QwenLM/Qwen) ⭐ 22,091 | 🐛 43 | 🌐 Python | 📅 2026-03-05
+* [Kimi K2](https://github.com/moonshotai/Kimi-K2) ⭐ 11,127 | 🐛 75 | 📅 2026-01-21 - A series of open-source MoE language models by Moonshot AI for agentic tasks. #opensource
+* [GLM](https://github.com/zai-org/GLM-5) ⭐ 7,502 | 🐛 17 | 📅 2026-10-15 - A series of open-source MoE language models by Z.ai for agentic tasks. #opensource
 * [OpenAI API](https://openai.com/api/) - OpenAI's API provides access to GPT models for natural language, coding, image generation, audio, and agent development.
 * [Gopher](https://deepmind.google/blog/language-modelling-at-scale-gopher-ethical-considerations-and-retrieval/) - Gopher by DeepMind is a 280 billion parameter language model.
 * [OPT](https://huggingface.co/facebook/opt-350m) - Open Pretrained Transformers (OPT) by Facebook is a suite of decoder-only pre-trained transformers. [Announcement](https://ai.meta.com/blog/democratizing-access-to-large-scale-language-models-with-opt-175b/).
@@ -75,8 +75,8 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Custom interfaces
 
-* [LibreChat](https://librechat.ai/) - LibreChat is a free and open-source chat interface for assistant AIs. [#opensource](https://github.com/danny-avila/LibreChat) ⭐ 47,637 | 🐛 1,097 | 🌐 TypeScript | 📅 2026-11-29.
-* [Chatbot UI](https://www.chatbotui.com/) - An open source ChatGPT UI. [#opensource](https://github.com/mckaywrigley/chatbot-ui) ⭐ 33,310 | 🐛 245 | 🌐 TypeScript | 📅 2024-08-03.
+* [LibreChat](https://librechat.ai/) - LibreChat is a free and open-source chat interface for assistant AIs. [#opensource](https://github.com/danny-avila/LibreChat) ⭐ 47,694 | 🐛 1,106 | 🌐 TypeScript | 📅 2026-11-30.
+* [Chatbot UI](https://www.chatbotui.com/) - An open source ChatGPT UI. [#opensource](https://github.com/mckaywrigley/chatbot-ui) ⭐ 33,308 | 🐛 245 | 🌐 TypeScript | 📅 2024-08-03.
 
 ### Search engines
 
@@ -88,12 +88,12 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Local search engines
 
-* [privateGPT](https://github.com/zylon-ai/private-gpt) ⭐ 57,671 | 🐛 34 | 🌐 Python | 📅 2026-11-26 - Ask questions to your documents without an internet connection, using the power of LLMs.
-* [quivr](https://github.com/QuivrHQ/quivr) ⭐ 39,669 | 🐛 20 | 🌐 Go | 📅 2026-11-29 - Dump all your files and chat with it using your generative AI second brain using LLMs & embeddings.
+* [privateGPT](https://github.com/zylon-ai/private-gpt) ⭐ 57,671 | 🐛 35 | 🌐 Python | 📅 2026-11-30 - Ask questions to your documents without an internet connection, using the power of LLMs.
+* [quivr](https://github.com/QuivrHQ/quivr) ⭐ 39,667 | 🐛 19 | 🌐 Go | 📅 2026-11-30 - Dump all your files and chat with it using your generative AI second brain using LLMs & embeddings.
 
 ### Writing assistants
 
-* [Humanize-Text](https://github.com/lynote-ai/humanize-text) ⭐ 3,453 | 🐛 39 | 🌐 Python | 📅 2026-10-22 - AI text humanizer with a multilingual rewriting pipeline and step-by-step examples. #opensource
+* [Humanize-Text](https://github.com/lynote-ai/humanize-text) ⭐ 3,460 | 🐛 39 | 🌐 Python | 📅 2026-11-30 - AI text humanizer with a multilingual rewriting pipeline and step-by-step examples. #opensource
 * [Jasper](https://www.jasper.ai/) - Create content faster with artificial intelligence.
 * [Compose AI](https://www.compose.ai/) - Compose AI is a free Chrome extension that cuts your writing time by 40% with AI-powered autocompletion.
 * [Rytr](https://rytr.me/) - Rytr is an AI writing assistant that helps you create high-quality content.
@@ -128,8 +128,8 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Productivity
 
-* [Open Notebook](https://www.open-notebook.ai) - An open source implementation of NotebookLM with more flexibility and features. [#opensource](https://github.com/lfnovo/open-notebook) ⭐ 42,332 | 🐛 125 | 🌐 TypeScript | 📅 2026-11-29
-* [Screenpipe](https://github.com/screenpipe/screenpipe) ⭐ 22,601 | 🐛 26 | 🌐 Rust | 📅 2026-11-28 - An open-source tool for recording screen and audio activity with AI-powered search, automations, and support for local LLMs. #opensource
+* [Open Notebook](https://www.open-notebook.ai) - An open source implementation of NotebookLM with more flexibility and features. [#opensource](https://github.com/lfnovo/open-notebook) ⭐ 42,356 | 🐛 137 | 🌐 TypeScript | 📅 2026-11-29
+* [Screenpipe](https://github.com/screenpipe/screenpipe) ⭐ 22,608 | 🐛 28 | 🌐 Rust | 📅 2026-11-30 - An open-source tool for recording screen and audio activity with AI-powered search, automations, and support for local LLMs. #opensource
 * [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF.
 * [Mem](https://mem.ai/) - Mem is the world's first AI-powered workspace that's personalized to you. Amplify your creativity, automate the mundane, and stay organized automatically.
 * [Taskade](https://www.taskade.com/) - Outline tasks, notes, generated structured lists and mind maps with Taskade AI.
@@ -149,10 +149,10 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Academia
 
-* [STORM](https://storm.genie.stanford.edu/) - An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. [#opensource](https://github.com/stanford-oval/storm/) ⭐ 31,977 | 🐛 125 | 🌐 Python | 📅 2025-09-30
-* [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) ⭐ 9,691 | 🐛 2,135 | 🌐 Python | 📅 2026-11-29 - A deep research tool for searching academic sources, the web, and private documents with local or cloud LLMs. [#opensource](https://github.com/LearningCircuit/local-deep-research) ⭐ 9,691 | 🐛 2,135 | 🌐 Python | 📅 2026-11-29
-* [Paper2Agent](https://paper2agent.ai/) - Converts research papers and associated codebases into tested MCP servers and interactive AI agents. [#opensource](https://github.com/jmiao24/Paper2Agent) ⭐ 4,106 | 🐛 7 | 🌐 Python | 📅 2026-09-17
-* [ASReview](https://asreview.nl/) - Open-source AI-powered tool for systematic reviews, helping researchers screen large volumes of academic literature efficiently. [#opensource](https://github.com/asreview/asreview) ⭐ 1,079 | 🐛 134 | 🌐 Python | 📅 2026-11-23
+* [STORM](https://storm.genie.stanford.edu/) - An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations. [#opensource](https://github.com/stanford-oval/storm/) ⭐ 31,983 | 🐛 125 | 🌐 Python | 📅 2025-09-30
+* [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) ⭐ 9,697 | 🐛 2,413 | 🌐 Python | 📅 2026-11-30 - A deep research tool for searching academic sources, the web, and private documents with local or cloud LLMs. [#opensource](https://github.com/LearningCircuit/local-deep-research) ⭐ 9,697 | 🐛 2,413 | 🌐 Python | 📅 2026-11-30
+* [Paper2Agent](https://paper2agent.ai/) - Converts research papers and associated codebases into tested MCP servers and interactive AI agents. [#opensource](https://github.com/jmiao24/Paper2Agent) ⭐ 4,120 | 🐛 7 | 🌐 Python | 📅 2026-09-17
+* [ASReview](https://asreview.nl/) - Open-source AI-powered tool for systematic reviews, helping researchers screen large volumes of academic literature efficiently. [#opensource](https://github.com/asreview/asreview) ⭐ 1,080 | 🐛 134 | 🌐 Python | 📅 2026-11-23
 * [Elicit](https://elicit.org/) - Elicit uses language models to help you automate research workflows, like parts of literature review.
 * [genei](https://www.genei.io/) - Summarise academic articles in seconds and save 80% on your research times.
 * [Explainpaper](https://www.explainpaper.com/) - A better way to read academic papers. Upload a paper, highlight confusing text, get an explanation.
@@ -181,16 +181,16 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Coding Assistants
 
-* [Open Interpreter](https://github.com/openinterpreter/open-interpreter) ⭐ 68,999 | 🐛 32 | 🌐 Rust | 📅 2026-11-28 - OpenAI's Code Interpreter in your terminal, running locally.
-* [aider](https://aider.chat/) - AI pair programming in your terminal, supporting multiple LLM providers. [#opensource](https://github.com/paul-gauthier/aider) ⭐ 50,308 | 🐛 1,999 | 🌐 Python | 📅 2026-05-22
-* [Continue](https://www.continue.dev/) - Open-source AI code assistant. Connect any model and any context to create custom autocomplete and chat experiences inside the IDE. [#opensource](https://github.com/continuedev/continue) ⭐ 36,590 | 🐛 857 | 🌐 TypeScript | 📅 2026-11-28
-* [Kilo](https://kilo.ai/) - Open-source AI coding assistant for VS Code, JetBrains, and the CLI. [#opensource](https://github.com/Kilo-Org/kilocode) ⭐ 28,154 | 🐛 1,010 | 🌐 TypeScript | 📅 2026-11-29
+* [Open Interpreter](https://github.com/openinterpreter/open-interpreter) ⭐ 69,011 | 🐛 32 | 🌐 Rust | 📅 2026-11-28 - OpenAI's Code Interpreter in your terminal, running locally.
+* [aider](https://aider.chat/) - AI pair programming in your terminal, supporting multiple LLM providers. [#opensource](https://github.com/paul-gauthier/aider) ⭐ 50,323 | 🐛 2,003 | 🌐 Python | 📅 2026-05-22
+* [Continue](https://www.continue.dev/) - Open-source AI code assistant. Connect any model and any context to create custom autocomplete and chat experiences inside the IDE. [#opensource](https://github.com/continuedev/continue) ⭐ 36,592 | 🐛 859 | 🌐 TypeScript | 📅 2026-11-29
+* [Kilo](https://kilo.ai/) - Open-source AI coding assistant for VS Code, JetBrains, and the CLI. [#opensource](https://github.com/Kilo-Org/kilocode) ⭐ 28,167 | 🐛 1,020 | 🌐 TypeScript | 📅 2026-11-30
 * [RooCode](https://github.com/RooCodeInc/Roo-Code) ⚠️ Archived - An AI-powered autonomous coding agent integrated directly into VS Code. [#opensource](https://github.com/RooCodeInc/Roo-Code) ⚠️ Archived
-* [PR-Agent](https://github.com/The-PR-Agent/pr-agent) ⭐ 16,756 | 🐛 50 | 🌐 Python | 📅 2026-11-29 - AI-powered tool for automated PR analysis, feedback, suggestions and more.
-* [Plandex](https://github.com/plandex-ai/plandex) ⭐ 15,934 | 🐛 71 | 🌐 Go | 📅 2025-10-03 - Open source, terminal-based AI programming engine for complex tasks. [#opensource](https://github.com/plandex-ai/plandex) ⭐ 15,934 | 🐛 71 | 🌐 Go | 📅 2025-10-03
-* [Jupyter AI](https://github.com/jupyterlab/jupyter-ai) ⭐ 4,455 | 🐛 323 | 🌐 Python | 📅 2026-11-24 - An open-source, configurable AI assistant in Jupyter Notebook and JupyterLab that supports 100+ LLMs, including locally-hosted models from Ollama and GPT4All. #opensource
+* [PR-Agent](https://github.com/The-PR-Agent/pr-agent) ⭐ 16,772 | 🐛 54 | 🌐 Python | 📅 2026-11-30 - AI-powered tool for automated PR analysis, feedback, suggestions and more.
+* [Plandex](https://github.com/plandex-ai/plandex) ⭐ 15,932 | 🐛 71 | 🌐 Go | 📅 2025-10-03 - Open source, terminal-based AI programming engine for complex tasks. [#opensource](https://github.com/plandex-ai/plandex) ⭐ 15,932 | 🐛 71 | 🌐 Go | 📅 2025-10-03
+* [Jupyter AI](https://github.com/jupyterlab/jupyter-ai) ⭐ 4,456 | 🐛 323 | 🌐 Python | 📅 2026-11-24 - An open-source, configurable AI assistant in Jupyter Notebook and JupyterLab that supports 100+ LLMs, including locally-hosted models from Ollama and GPT4All. #opensource
 * [TurboPilot](https://github.com/ravenscroftj/turbopilot) ⚠️ Archived - A self-hosted copilot clone which uses the library behind llama.cpp to run the 6 billion parameter Salesforce Codegen model in 4 GB of RAM.
-* [GPT-Code UI](https://github.com/ricklamers/gpt-code-ui) ⭐ 3,527 | 🐛 10 | 🌐 Python | 📅 2024-03-20 - An open source implementation of OpenAI's ChatGPT Code interpreter. #opensource
+* [GPT-Code UI](https://github.com/ricklamers/gpt-code-ui) ⭐ 3,525 | 🐛 10 | 🌐 Python | 📅 2024-03-20 - An open source implementation of OpenAI's ChatGPT Code interpreter. #opensource
 * [DataLine](https://dataline.app) - An AI-driven data analysis and visualization tool. [#opensource](https://github.com/RamiAwar/dataline) ⭐ 1,596 | 🐛 43 | 🌐 TypeScript | 📅 2026-02-11
 * [GitHub Copilot](https://github.com/features/copilot) - GitHub Copilot uses the OpenAI Codex to suggest code and entire functions in real-time, right from your editor.
 * [OpenAI Codex](https://platform.openai.com/docs/guides/code/) - An AI system by OpenAI that translates natural language to code.
@@ -207,30 +207,30 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Developer tools
 
-* [REA (Reverse Engineer Anything)](https://rea.tools/) - Connects coding agents to reverse-engineering tools through MCP to analyze binaries, applications, and runtime behavior. [#opensource](https://github.com/morluto/rea) ⭐ 482,958 | 🐛 1,124 | 🌐 TypeScript | 📅 2026-11-29
-* [llama.cpp](https://github.com/ggml-org/llama.cpp) ⭐ 136,598 | 🐛 2,703 | 🌐 C++ | 📅 2026-11-29 - Inference of Meta's LLaMA model (and others) in pure C/C++. #opensource
-* [Unsloth](https://unsloth.ai) - A Python library for fine-tuning LLMs [#opensource](https://github.com/unslothai/unsloth) ⭐ 80,485 | 🐛 606 | 🌐 Python | 📅 2026-11-29.
-* [gpt4all](https://github.com/nomic-ai/gpt4all) ⭐ 77,338 | 🐛 772 | 🌐 C++ | 📅 2025-05-27 - A chatbot trained on a massive collection of clean assistant data including code, stories and dialogue.
-* [LLM App](https://github.com/pathwaycom/llm-app) ⭐ 58,663 | 🐛 6 | 🌐 Python | 📅 2026-11-10 - Open-source Python library to build real-time LLM-enabled data pipeline.
-* [bitnet.cpp](https://github.com/microsoft/BitNet) ⭐ 42,532 | 🐛 385 | 🌐 C++ | 📅 2026-07-27 - Official inference framework for 1-bit LLMs, by Microsoft. [#opensource](https://github.com/microsoft/BitNet) ⭐ 42,532 | 🐛 385 | 🌐 C++ | 📅 2026-07-27
-* [Langfuse](https://langfuse.com/) - An open-source LLM engineering platform for tracing, evaluation, prompt management, and metrics. [#opensource](https://github.com/langfuse/langfuse) ⭐ 37,974 | 🐛 1,256 | 🌐 TypeScript | 📅 2026-11-29
-* [Repomix](https://repomix.com/) - Pack your codebase into AI-friendly formats. [#opensource](https://github.com/yamadashy/repomix) ⭐ 29,503 | 🐛 179 | 🌐 TypeScript | 📅 2026-11-29
-* [MLflow](https://mlflow.org/) - An open-source platform for tracking ML experiments, evaluating models and prompts, deploying models, and adding LLM observability. [#opensource](https://github.com/mlflow/mlflow) ⭐ 29,014 | 🐛 2,301 | 🌐 Python | 📅 2026-11-29
+* [REA (Reverse Engineer Anything)](https://rea.tools/) - Connects coding agents to reverse-engineering tools through MCP to analyze binaries, applications, and runtime behavior. [#opensource](https://github.com/morluto/rea) ⭐ 484,603 | 🐛 1,067 | 🌐 TypeScript | 📅 2026-11-30
+* [llama.cpp](https://github.com/ggml-org/llama.cpp) ⭐ 136,764 | 🐛 2,734 | 🌐 C++ | 📅 2026-11-30 - Inference of Meta's LLaMA model (and others) in pure C/C++. #opensource
+* [Unsloth](https://unsloth.ai) - A Python library for fine-tuning LLMs [#opensource](https://github.com/unslothai/unsloth) ⭐ 80,551 | 🐛 586 | 🌐 Python | 📅 2026-11-30.
+* [gpt4all](https://github.com/nomic-ai/gpt4all) ⭐ 77,334 | 🐛 772 | 🌐 C++ | 📅 2025-05-27 - A chatbot trained on a massive collection of clean assistant data including code, stories and dialogue.
+* [LLM App](https://github.com/pathwaycom/llm-app) ⭐ 58,659 | 🐛 6 | 🌐 Python | 📅 2026-11-10 - Open-source Python library to build real-time LLM-enabled data pipeline.
+* [bitnet.cpp](https://github.com/microsoft/BitNet) ⭐ 42,560 | 🐛 385 | 🌐 C++ | 📅 2026-07-27 - Official inference framework for 1-bit LLMs, by Microsoft. [#opensource](https://github.com/microsoft/BitNet) ⭐ 42,560 | 🐛 385 | 🌐 C++ | 📅 2026-07-27
+* [Langfuse](https://langfuse.com/) - An open-source LLM engineering platform for tracing, evaluation, prompt management, and metrics. [#opensource](https://github.com/langfuse/langfuse) ⭐ 38,018 | 🐛 1,250 | 🌐 TypeScript | 📅 2026-11-30
+* [Repomix](https://repomix.com/) - Pack your codebase into AI-friendly formats. [#opensource](https://github.com/yamadashy/repomix) ⭐ 29,532 | 🐛 179 | 🌐 TypeScript | 📅 2026-11-30
+* [MLflow](https://mlflow.org/) - An open-source platform for tracking ML experiments, evaluating models and prompts, deploying models, and adding LLM observability. [#opensource](https://github.com/mlflow/mlflow) ⭐ 29,036 | 🐛 2,306 | 🌐 Python | 📅 2026-11-30
 * [Vanna.ai](https://vanna.ai/) - An open-source Python RAG framework for SQL generation and related functionality. [#opensource](https://github.com/vanna-ai/vanna) ⚠️ Archived
-* [Opik](https://github.com/comet-ml/opik) ⭐ 23,527 | 🐛 237 | 🌐 Java | 📅 2026-11-29 - An open-source platform for tracing, evaluating, and monitoring LLM applications. [#opensource](https://github.com/comet-ml/opik) ⭐ 23,527 | 🐛 237 | 🌐 Java | 📅 2026-11-29
-* [Wren AI](https://www.getwren.ai/oss) - An open-source text-to-SQL and generative BI agent with a semantic layer. [#opensource](https://github.com/Canner/WrenAI) ⭐ 18,428 | 🐛 244 | 🌐 Python | 📅 2026-11-27
-* [Gitingest](https://gitingest.com/) - Turn any Git repository into a simple text digest of its codebase so it can be fed into any LLM. [#opensource](https://github.com/cyclotruc/gitingest) ⭐ 16,202 | 🐛 20 | 🌐 Python | 📅 2026-11-28
-* [Ludwig](https://github.com/ludwig-ai/ludwig) ⭐ 11,793 | 🐛 3 | 🌐 Python | 📅 2026-11-23 - A low-code framework for building custom AI models like LLMs and other deep neural networks. [#opensource](https://github.com/ludwig-ai/ludwig) ⭐ 11,793 | 🐛 3 | 🌐 Python | 📅 2026-11-23
-* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,104 | 🐛 1,684 | 🌐 Go | 📅 2026-11-29 - An open-source LLM gateway with routing, load balancing, guardrails, and observability for 1000+ models. #opensource
-* [Model Context Protocol](https://modelcontextprotocol.io/) - An open standard for connecting AI models to external tools and data sources. [MCP Registry](https://registry.modelcontextprotocol.io/) [#opensource](https://github.com/modelcontextprotocol/modelcontextprotocol) ⭐ 9,793 | 🐛 98 | 🌐 TypeScript | 📅 2026-11-29
-* [Steel Browser](https://github.com/steel-dev/steel-browser) ⭐ 8,029 | 🐛 85 | 🌐 TypeScript | 📅 2026-11-28 - An open-source browser sandbox and automation infrastructure for AI agents, with session management, screenshots, PDFs, proxies, and anti-bot tooling. #opensource
-* [Manifest](https://manifest.build) - An open-source LLM router that routes agent requests to the most cost-effective model, with usage limits and model benchmarking. [#opensource](https://github.com/mnfst/manifest) ⭐ 7,663 | 🐛 60 | 🌐 TypeScript | 📅 2026-11-26
-* [Helicone AI](https://helicone.ai/) - Open-source LLM observability platform for logging, monitoring, and debugging AI applications. [#opensource](https://github.com/Helicone/helicone) ⭐ 6,297 | 🐛 197 | 🌐 TypeScript | 📅 2026-11-26
-* [agenta](https://github.com/agenta-ai/agenta) ⭐ 4,949 | 🐛 322 | 🌐 TypeScript | 📅 2026-11-29 - An open-source end-to-end LLMOps platform for prompt engineering, evaluation, and deployment. #opensource
-* [OpenLIT](https://github.com/openlit/openlit) ⭐ 3,110 | 🐛 212 | 🌐 TypeScript | 📅 2026-11-28 - Open-source GenAI and LLM observability platform native to OpenTelemetry with traces and metrics. #opensource
-* [Agentset](https://agentset.ai/) - An open-source platform for building and evaluating RAG and agentic applications. [#opensource](https://github.com/agentset-ai/agentset) ⭐ 2,137 | 🐛 19 | 🌐 TypeScript | 📅 2026-10-28
-* [SymbolicAI](https://github.com/ExtensityAI/symbolicai) ⭐ 1,784 | 🐛 2 | 🌐 Python | 📅 2026-10-22 - A neuro-symbolic framework for building applications with LLMs at the core.
-* [rehydra](https://github.com/rehydra-ai/rehydra-sdk) ⭐ 111 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-20 - A zero-trust SDK for anonymizing PII locally before sending prompts to LLMs and seamlessly rehydrating the response.
+* [Opik](https://github.com/comet-ml/opik) ⭐ 23,531 | 🐛 243 | 🌐 Java | 📅 2026-11-30 - An open-source platform for tracing, evaluating, and monitoring LLM applications. [#opensource](https://github.com/comet-ml/opik) ⭐ 23,531 | 🐛 243 | 🌐 Java | 📅 2026-11-30
+* [Wren AI](https://www.getwren.ai/oss) - An open-source text-to-SQL and generative BI agent with a semantic layer. [#opensource](https://github.com/Canner/WrenAI) ⭐ 18,437 | 🐛 242 | 🌐 Python | 📅 2026-11-30
+* [Gitingest](https://gitingest.com/) - Turn any Git repository into a simple text digest of its codebase so it can be fed into any LLM. [#opensource](https://github.com/cyclotruc/gitingest) ⭐ 16,209 | 🐛 20 | 🌐 Python | 📅 2026-11-28
+* [Ludwig](https://github.com/ludwig-ai/ludwig) ⭐ 11,793 | 🐛 5 | 🌐 Python | 📅 2026-11-23 - A low-code framework for building custom AI models like LLMs and other deep neural networks. [#opensource](https://github.com/ludwig-ai/ludwig) ⭐ 11,793 | 🐛 5 | 🌐 Python | 📅 2026-11-23
+* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,127 | 🐛 1,698 | 🌐 Go | 📅 2026-11-30 - An open-source LLM gateway with routing, load balancing, guardrails, and observability for 1000+ models. #opensource
+* [Model Context Protocol](https://modelcontextprotocol.io/) - An open standard for connecting AI models to external tools and data sources. [MCP Registry](https://registry.modelcontextprotocol.io/) [#opensource](https://github.com/modelcontextprotocol/modelcontextprotocol) ⭐ 9,799 | 🐛 100 | 🌐 TypeScript | 📅 2026-11-30
+* [Steel Browser](https://github.com/steel-dev/steel-browser) ⭐ 8,037 | 🐛 87 | 🌐 TypeScript | 📅 2026-11-28 - An open-source browser sandbox and automation infrastructure for AI agents, with session management, screenshots, PDFs, proxies, and anti-bot tooling. #opensource
+* [Manifest](https://manifest.build) - An open-source LLM router that routes agent requests to the most cost-effective model, with usage limits and model benchmarking. [#opensource](https://github.com/mnfst/manifest) ⭐ 7,664 | 🐛 56 | 🌐 TypeScript | 📅 2026-11-30
+* [Helicone AI](https://helicone.ai/) - Open-source LLM observability platform for logging, monitoring, and debugging AI applications. [#opensource](https://github.com/Helicone/helicone) ⭐ 6,296 | 🐛 198 | 🌐 TypeScript | 📅 2026-11-26
+* [agenta](https://github.com/agenta-ai/agenta) ⭐ 4,952 | 🐛 308 | 🌐 TypeScript | 📅 2026-11-30 - An open-source end-to-end LLMOps platform for prompt engineering, evaluation, and deployment. #opensource
+* [OpenLIT](https://github.com/openlit/openlit) ⭐ 3,113 | 🐛 207 | 🌐 TypeScript | 📅 2026-11-30 - Open-source GenAI and LLM observability platform native to OpenTelemetry with traces and metrics. #opensource
+* [Agentset](https://agentset.ai/) - An open-source platform for building and evaluating RAG and agentic applications. [#opensource](https://github.com/agentset-ai/agentset) ⭐ 2,136 | 🐛 19 | 🌐 TypeScript | 📅 2026-10-28
+* [SymbolicAI](https://github.com/ExtensityAI/symbolicai) ⭐ 1,783 | 🐛 2 | 🌐 Python | 📅 2026-10-22 - A neuro-symbolic framework for building applications with LLMs at the core.
+* [rehydra](https://github.com/rehydra-ai/rehydra-sdk) ⭐ 111 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-20 - A zero-trust SDK for anonymizing PII locally before sending prompts to LLMs and seamlessly rehydrating the response.
 * [ai-i18n](https://github.com/i18n-actions/ai-i18n) ⭐ 19 | 🐛 0 | 🌐 TypeScript | 📅 2026-08-19 - A GitHub Action that uses LLMs (Claude, GPT, Ollama) to automatically translate i18n localization files. #opensource
 * [Cohere](https://cohere.com/) - Cohere provides access to advanced Large Language Models and NLP tools.
 * [Haystack](https://haystack.deepset.ai/) - A framework for building NLP applications (e.g. agents, semantic search, question-answering) with language models.
@@ -254,13 +254,13 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Local LLM Deployment
 
-* [Ollama](https://github.com/ollama/ollama) ⭐ 188,498 | 🐛 4,841 | 🌐 Go | 📅 2026-11-29 - Get up and running with large language models locally.
-* [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,797 | 🐛 287 | 🌐 Svelte | 📅 2026-11-27 - An extensible, feature-rich, and user-friendly self-hosted AI platform designed to operate entirely offline. #opensource
-* [Jan](https://jan.ai/) - Run LLMs like Mistral or Llama2 locally and offline on your computer, or connect to remote AI APIs. [#opensource](https://github.com/janhq/jan) ⭐ 46,277 | 🐛 589 | 🌐 Rust | 📅 2026-11-23
-* [LLM](https://llm.datasette.io/) - A CLI utility and Python library for interacting with Large Language Models, remote and local. [#opensource](https://github.com/simonw/llm) ⭐ 12,864 | 🐛 831 | 🌐 Python | 📅 2026-11-25
-* [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) ⭐ 4,190 | 🐛 26 | 🌐 Python | 📅 2026-11-29 - OpenAI-compatible local LLM inference server optimized for Apple Silicon, with tool calling, reasoning, vision, and structured output support. #opensource
-* [off-grid-mobile](https://github.com/alichherawalla/off-grid-mobile-ai) ⭐ 3,674 | 🐛 148 | 🌐 TypeScript | 📅 2026-11-28 - React Native app for running LLMs, vision models, and Stable Diffusion on-device on iOS and Android without internet access. #opensource
-* [Harbor](https://github.com/av/harbor) ⭐ 3,285 | 🐛 10 | 🌐 Python | 📅 2026-11-11 - A containerized toolkit for running local LLM backends, UIs, and supporting services with one command. #opensource
+* [Ollama](https://github.com/ollama/ollama) ⭐ 188,635 | 🐛 4,868 | 🌐 Go | 📅 2026-11-29 - Get up and running with large language models locally.
+* [Open WebUI](https://github.com/open-webui/open-webui) ⭐ 159,891 | 🐛 277 | 🌐 Svelte | 📅 2026-11-30 - An extensible, feature-rich, and user-friendly self-hosted AI platform designed to operate entirely offline. #opensource
+* [Jan](https://jan.ai/) - Run LLMs like Mistral or Llama2 locally and offline on your computer, or connect to remote AI APIs. [#opensource](https://github.com/janhq/jan) ⭐ 46,302 | 🐛 583 | 🌐 Rust | 📅 2026-11-23
+* [LLM](https://llm.datasette.io/) - A CLI utility and Python library for interacting with Large Language Models, remote and local. [#opensource](https://github.com/simonw/llm) ⭐ 12,871 | 🐛 832 | 🌐 Python | 📅 2026-11-25
+* [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) ⭐ 4,197 | 🐛 25 | 🌐 Python | 📅 2026-11-29 - OpenAI-compatible local LLM inference server optimized for Apple Silicon, with tool calling, reasoning, vision, and structured output support. #opensource
+* [off-grid-mobile](https://github.com/alichherawalla/off-grid-mobile-ai) ⭐ 3,688 | 🐛 149 | 🌐 TypeScript | 📅 2026-11-30 - React Native app for running LLMs, vision models, and Stable Diffusion on-device on iOS and Android without internet access. #opensource
+* [Harbor](https://github.com/av/harbor) ⭐ 3,286 | 🐛 10 | 🌐 Python | 📅 2026-11-11 - A containerized toolkit for running local LLM backends, UIs, and supporting services with one command. #opensource
 * [Msty](https://msty.ai/) - A straightforward and powerful interface for local and online AI models.
 * [PyGPT](https://pygpt.net/) - Personal desktop AI assistant with chat, vision, agents, image generation, tools and commands, voice control and more. #opensource
 * [LM Studio](https://lmstudio.ai) - Download and run local LLMs on your computer.
@@ -270,26 +270,26 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Autonomous agents
 
-* [OpenClaw](https://openclaw.ai) - A personal AI assistant you run on your own devices. [#opensource](https://github.com/openclaw/openclaw) ⭐ 395,430 | 🐛 9,598 | 🌐 TypeScript | 📅 2026-11-29
-* [Hermes Agent](https://hermes-agent.nousresearch.com) - A self-improving personal agent with memory, messaging integrations, and sandboxed tool execution. [#opensource](https://github.com/NousResearch/hermes-agent) ⭐ 266,942 | 🐛 54,542 | 🌐 Python | 📅 2026-11-29
-* [OpenCode](https://opencode.ai) - The open-source AI coding agent. [#opensource](https://github.com/anomalyco/opencode) ⭐ 229,943 | 🐛 4,160 | 🌐 TypeScript | 📅 2026-11-29
-* [Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,221 | 🐛 799 | 🌐 Python | 📅 2026-11-29 - An experimental open-source attempt to make GPT-4 fully autonomous.
-* [Gemini CLI](https://geminicli.com) - An open-source AI agent that brings the power of Gemini directly into your terminal. [#opensource](https://github.com/google-gemini/gemini-cli) ⭐ 109,364 | 🐛 772 | 🌐 TypeScript | 📅 2026-11-29
-* [OpenHands](https://github.com/OpenHands/OpenHands) ⭐ 94,547 | 🐛 1,259 | 🌐 TypeScript | 📅 2026-11-29 - An autonomous agent designed to navigate the complexities of software engineering. #opensource
-* [MetaGPT](https://github.com/FoundationAgents/MetaGPT) ⭐ 71,515 | 🐛 168 | 🌐 Python | 📅 2026-01-21 - The Multi-Agent Framework: Given one line requirement, return PRD, design, tasks, repo.
+* [OpenClaw](https://openclaw.ai) - A personal AI assistant you run on your own devices. [#opensource](https://github.com/openclaw/openclaw) ⭐ 395,480 | 🐛 9,541 | 🌐 TypeScript | 📅 2026-11-30
+* [Hermes Agent](https://hermes-agent.nousresearch.com) - A self-improving personal agent with memory, messaging integrations, and sandboxed tool execution. [#opensource](https://github.com/NousResearch/hermes-agent) ⭐ 267,242 | 🐛 54,653 | 🌐 Python | 📅 2026-11-30
+* [OpenCode](https://opencode.ai) - The open-source AI coding agent. [#opensource](https://github.com/anomalyco/opencode) ⭐ 230,217 | 🐛 4,198 | 🌐 TypeScript | 📅 2026-11-30
+* [Auto-GPT](https://github.com/Significant-Gravitas/AutoGPT) ⭐ 188,231 | 🐛 816 | 🌐 Python | 📅 2026-11-30 - An experimental open-source attempt to make GPT-4 fully autonomous.
+* [Gemini CLI](https://geminicli.com) - An open-source AI agent that brings the power of Gemini directly into your terminal. [#opensource](https://github.com/google-gemini/gemini-cli) ⭐ 109,440 | 🐛 786 | 🌐 TypeScript | 📅 2026-11-30
+* [OpenHands](https://github.com/OpenHands/OpenHands) ⭐ 94,623 | 🐛 1,239 | 🌐 TypeScript | 📅 2026-11-30 - An autonomous agent designed to navigate the complexities of software engineering. #opensource
+* [MetaGPT](https://github.com/FoundationAgents/MetaGPT) ⭐ 71,532 | 🐛 169 | 🌐 Python | 📅 2026-01-21 - The Multi-Agent Framework: Given one line requirement, return PRD, design, tasks, repo.
 * [AutoGen](https://github.com/microsoft/autogen) ⚠️ Archived - AutoGen is a framework that enables the development of LLM applications using multiple agents that can converse with each other to solve tasks.
 * [GPT Engineer](https://github.com/AntonOsika/gpt-engineer) ⚠️ Archived - Specify what you want it to build, the AI asks for clarification, and then builds it.
 * [AgentGPT](https://github.com/reworkd/AgentGPT) ⚠️ Archived - Assemble, configure, and deploy autonomous AI Agents in your browser.
 * [GPT Pilot](https://github.com/Pythagora-io/gpt-pilot) ⭐ 33,633 | 🐛 259 | 🌐 Python | 📅 2026-06-18 - Dev tool that writes scalable apps from scratch while the developer oversees the implementation.
-* [Mastra](https://mastra.ai) - A TypeScript framework for building AI agents, workflows, and applications. [#opensource](https://github.com/mastra-ai/mastra) ⭐ 29,894 | 🐛 892 | 🌐 TypeScript | 📅 2026-11-29
-* [Agent Skills](https://agentskills.io) - Open format and reference SDK for packaging reusable capabilities and expertise for AI agents. [#opensource](https://github.com/agentskills/agentskills) ⭐ 27,740 | 🐛 132 | 🌐 Python | 📅 2026-11-04
-* [babyagi](https://github.com/yoheinakajima/babyagi) ⭐ 22,363 | 🐛 31 | 🌐 Python | 📅 2026-01-31 - An AI-powered task management system.
-* [Davika](https://github.com/stitionai/devika) ⭐ 19,546 | 🐛 202 | 🌐 Python | 📅 2025-09-25 - An agentic AI software engineer. #opensource
-* [Hive](https://github.com/aden-hive/hive) ⭐ 11,192 | 🐛 1,116 | 🌐 Python | 📅 2026-11-17 - An open-source multi-agent framework with auto-generated graphs, evolution loops, and MCP integration. #opensource
-* [PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 9,753 | 🐛 155 | 🌐 Python | 📅 2026-11-29 - A framework for building multi-agent AI systems with workflows, tool integrations, and memory. #opensource
-* [GPT Prompt Engineer](https://github.com/mshumer/gpt-prompt-engineer) ⭐ 9,677 | 🐛 33 | 🌐 Jupyter Notebook | 📅 2025-10-16 - Automated prompt engineering. It generates, tests, and ranks prompts to find the best ones.
-* [OpenAgents](https://github.com/openagents-org/openagents) ⭐ 4,472 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-29 - Open-source platform for building AI agent networks with multi-protocol support (WebSocket, gRPC, HTTP, MCP, A2A). #opensource
-* [Dorothy](https://github.com/Charlie85270/Dorothy) ⭐ 359 | 🐛 11 | 🌐 TypeScript | 📅 2026-10-23 - An open-source desktop app to orchestrate multiple AI CLI agents simultaneously with automations and Kanban management. #opensource
+* [Mastra](https://mastra.ai) - A TypeScript framework for building AI agents, workflows, and applications. [#opensource](https://github.com/mastra-ai/mastra) ⭐ 29,923 | 🐛 890 | 🌐 TypeScript | 📅 2026-11-30
+* [Agent Skills](https://agentskills.io) - Open format and reference SDK for packaging reusable capabilities and expertise for AI agents. [#opensource](https://github.com/agentskills/agentskills) ⭐ 27,777 | 🐛 132 | 🌐 Python | 📅 2026-11-04
+* [babyagi](https://github.com/yoheinakajima/babyagi) ⭐ 22,361 | 🐛 31 | 🌐 Python | 📅 2026-01-31 - An AI-powered task management system.
+* [Davika](https://github.com/stitionai/devika) ⭐ 19,547 | 🐛 202 | 🌐 Python | 📅 2025-09-25 - An agentic AI software engineer. #opensource
+* [Hive](https://github.com/aden-hive/hive) ⭐ 11,195 | 🐛 1,116 | 🌐 Python | 📅 2026-11-29 - An open-source multi-agent framework with auto-generated graphs, evolution loops, and MCP integration. #opensource
+* [PraisonAI](https://github.com/MervinPraison/PraisonAI) ⭐ 9,815 | 🐛 147 | 🌐 Python | 📅 2026-11-30 - A framework for building multi-agent AI systems with workflows, tool integrations, and memory. #opensource
+* [GPT Prompt Engineer](https://github.com/mshumer/gpt-prompt-engineer) ⭐ 9,676 | 🐛 33 | 🌐 Jupyter Notebook | 📅 2025-10-16 - Automated prompt engineering. It generates, tests, and ranks prompts to find the best ones.
+* [OpenAgents](https://github.com/openagents-org/openagents) ⭐ 4,478 | 🐛 99 | 🌐 TypeScript | 📅 2026-11-30 - Open-source platform for building AI agent networks with multi-protocol support (WebSocket, gRPC, HTTP, MCP, A2A). #opensource
+* [Dorothy](https://github.com/Charlie85270/Dorothy) ⭐ 358 | 🐛 11 | 🌐 TypeScript | 📅 2026-10-23 - An open-source desktop app to orchestrate multiple AI CLI agents simultaneously with automations and Kanban management. #opensource
 * [Devin](https://devin.ai/) - An autonomous AI software engineer by Cognition Labs.
 * [n8n](https://n8n.io/) - A workflow automation platform that combines AI capabilities with business process automation.
 * [Sauna](https://www.sauna.ai) - An AI assistant built for compounding context. It learns your taste, detects hidden patterns, augments your brain context and works proactively.
@@ -309,7 +309,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 ### Models
 
 * [DragGAN](https://github.com/XingangPan/DragGAN) ⭐ 35,830 | 🐛 153 | 🌐 Python | 📅 2024-05-18 - Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold.
-* [Flux](https://github.com/black-forest-labs/flux) ⭐ 26,087 | 🐛 222 | 🌐 Python | 📅 2025-07-31 - Text-to-image models by Black Forest Labs with high-quality photorealistic output. #opensource
+* [Flux](https://github.com/black-forest-labs/flux) ⭐ 26,091 | 🐛 222 | 🌐 Python | 📅 2025-07-31 - Text-to-image models by Black Forest Labs with high-quality photorealistic output. #opensource
 * [DALL·E 2](https://openai.com/dall-e-2/) - DALL·E 2 by OpenAI is a new AI system that can create realistic images and art from a description in natural language.
 * [Stable Diffusion](https://huggingface.co/CompVis/stable-diffusion-v1-4) - Stable Diffusion by Stability AI is a state of the art text-to-image model that generates images from text. #opensource
 * [Midjourney](https://www.midjourney.com/) - Midjourney is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
@@ -364,8 +364,8 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Stable Diffusion resources
 
-* [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,184 | 🐛 5,666 | 🌐 Python | 📅 2026-11-29 - A node-based interface for building and running Stable Diffusion workflows. [#opensource](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,184 | 🐛 5,666 | 🌐 Python | 📅 2026-11-29
-* [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) ⭐ 4,396 | 🐛 26 | 🌐 Jupyter Notebook | 📅 2026-11-17 - Python materials for the online course on diffusion models by [@huggingface](https://github.com/huggingface).
+* [ComfyUI](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,363 | 🐛 5,681 | 🌐 Python | 📅 2026-11-30 - A node-based interface for building and running Stable Diffusion workflows. [#opensource](https://github.com/comfyanonymous/ComfyUI) ⭐ 149,363 | 🐛 5,681 | 🌐 Python | 📅 2026-11-30
+* [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) ⭐ 4,397 | 🐛 26 | 🌐 Jupyter Notebook | 📅 2026-11-17 - Python materials for the online course on diffusion models by [@huggingface](https://github.com/huggingface).
 * [Stable Horde](https://stablehorde.net/) - A crowdsourced distributed cluster of Stable Diffusion workers.
 * [DiffusionDB](https://diffusiondb.com/) - A list of all public apps, developer tools, guides and plugins for Stable Diffusion. [Airtable version](https://airtable.com/shr0HlBwbw3nZ8Ht3/tblxOCylXV8ynh7ti).
 * [PublicPrompts](https://publicprompts.art/) - A collection of free prompts for Stable Diffusion.
@@ -385,7 +385,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 * [Google Flow](https://labs.google/fx/tools/flow) - An AI filmmaking tool from Google, powered by Veo.
 * [Seedance 2.0](https://seed.bytedance.com/en/seedance2_0) - An image-to-video and text-to-video model developed by Niobotics ByteDance.
 * [MaxVideoAI](https://maxvideoai.com/examples) - A workspace for generating and comparing videos across multiple AI video models.
-* [HyperFrames](https://hyperframes.heygen.com/) - A framework for AI agents to render videos by writing HTML, CSS, and JavaScript. [#opensource](https://github.com/heygen-com/hyperframes) ⭐ 92,466 | 🐛 328 | 🌐 TypeScript | 📅 2026-11-29
+* [HyperFrames](https://hyperframes.heygen.com/) - A framework for AI agents to render videos by writing HTML, CSS, and JavaScript. [#opensource](https://github.com/heygen-com/hyperframes) ⭐ 93,272 | 🐛 327 | 🌐 TypeScript | 📅 2026-11-30
 
 ### Avatars
 
@@ -401,22 +401,22 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Text-to-speech
 
-* [VoiceStudio](https://voicestudio.sh/) - A local AI voice studio for speech generation, voice cloning, voice design, dubbing, and transcription. [#opensource](https://github.com/debpalash/VoiceStudio) ⭐ 120,173 | 🐛 21 | 🌐 Python | 📅 2026-11-29
-* [Bark](https://github.com/suno-ai/bark) ⭐ 39,421 | 🐛 269 | 🌐 Jupyter Notebook | 📅 2024-08-19 - A transformer-based text-to-audio model. #opensource
-* [TorToiSe](https://github.com/neonbjb/tortoise-tts) ⭐ 14,897 | 🐛 348 | 🌐 Jupyter Notebook | 📅 2024-11-19 - A multi-voice text-to-speech system trained with an emphasis on quality. #opensource
-* [TTS WebUI](https://github.com/rsxdalv/TTS-WebUI) ⭐ 3,317 | 🐛 70 | 🌐 Go | 📅 2026-11-28 - Web UI for running multiple text-to-speech, music generation, and audio tools. #opensource
+* [VoiceStudio](https://voicestudio.sh/) - A local AI voice studio for speech generation, voice cloning, voice design, dubbing, and transcription. [#opensource](https://github.com/debpalash/VoiceStudio) ⭐ 120,836 | 🐛 28 | 🌐 Python | 📅 2026-11-30
+* [Bark](https://github.com/suno-ai/bark) ⭐ 39,419 | 🐛 269 | 🌐 Jupyter Notebook | 📅 2024-08-19 - A transformer-based text-to-audio model. #opensource
+* [TorToiSe](https://github.com/neonbjb/tortoise-tts) ⭐ 14,896 | 🐛 348 | 🌐 Jupyter Notebook | 📅 2024-11-19 - A multi-voice text-to-speech system trained with an emphasis on quality. #opensource
+* [TTS WebUI](https://github.com/rsxdalv/TTS-WebUI) ⭐ 3,318 | 🐛 70 | 🌐 Go | 📅 2026-11-28 - Web UI for running multiple text-to-speech, music generation, and audio tools. #opensource
 * [Eleven Labs](https://elevenlabs.io/) - AI voice generator.
 * [Resemble AI](https://www.resemble.ai/) - AI voice generator and voice cloning for text to speech.
 * [WellSaid](https://www.wellsaid.io/) - Convert text to voice in real time.
 
 ### Speech-to-text
 
-* [Whisper](https://openai.com/index/whisper/) - Robust speech recognition via large-scale weak supervision. [#opensource](https://github.com/openai/whisper) ⭐ 113,726 | 🐛 190 | 🌐 Python | 📅 2026-08-31
-* [whisper.cpp](https://github.com/ggml-org/whisper.cpp) ⭐ 55,655 | 🐛 371 | 🌐 C++ | 📅 2026-11-26 - Port of OpenAI's Whisper model in C/C++. #opensource
-* [Handy](https://handy.computer/) - A desktop application for offline speech transcription into text fields on Windows, macOS, and Linux. [#opensource](https://github.com/cjpais/Handy) ⭐ 40,719 | 🐛 164 | 🌐 Rust | 📅 2026-11-27
-* [NeMo](https://github.com/NVIDIA-NeMo/Speech) ⭐ 18,798 | 🐛 456 | 🌐 Python | 📅 2026-11-29 - An open-source framework by NVIDIA for building speech AI systems, including automatic speech recognition and text-to-speech. #opensource
-* [Vibe Transcribe](https://thewh1teagle.github.io/vibe/) - All-in-one solution for effortless audio and video transcription. [#opensource](https://github.com/thewh1teagle/vibe) ⭐ 8,271 | 🐛 197 | 🌐 TypeScript | 📅 2026-11-21
-* [whisper-ctranslate2](https://github.com/Softcatala/whisper-ctranslate2) ⭐ 1,375 | 🐛 13 | 🌐 Python | 📅 2026-11-22 - A Whisper CLI client compatible with the original OpenAI client, using CTranslate2 for faster inference. [#opensource](https://github.com/Softcatala/whisper-ctranslate2) ⭐ 1,375 | 🐛 13 | 🌐 Python | 📅 2026-11-22
+* [Whisper](https://openai.com/index/whisper/) - Robust speech recognition via large-scale weak supervision. [#opensource](https://github.com/openai/whisper) ⭐ 113,840 | 🐛 190 | 🌐 Python | 📅 2026-08-31
+* [whisper.cpp](https://github.com/ggml-org/whisper.cpp) ⭐ 55,705 | 🐛 372 | 🌐 C++ | 📅 2026-11-30 - Port of OpenAI's Whisper model in C/C++. #opensource
+* [Handy](https://handy.computer/) - A desktop application for offline speech transcription into text fields on Windows, macOS, and Linux. [#opensource](https://github.com/cjpais/Handy) ⭐ 40,898 | 🐛 167 | 🌐 Rust | 📅 2026-11-27
+* [NeMo](https://github.com/NVIDIA-NeMo/Speech) ⭐ 18,798 | 🐛 454 | 🌐 Python | 📅 2026-11-30 - An open-source framework by NVIDIA for building speech AI systems, including automatic speech recognition and text-to-speech. #opensource
+* [Vibe Transcribe](https://thewh1teagle.github.io/vibe/) - All-in-one solution for effortless audio and video transcription. [#opensource](https://github.com/thewh1teagle/vibe) ⭐ 8,286 | 🐛 201 | 🌐 TypeScript | 📅 2026-11-21
+* [whisper-ctranslate2](https://github.com/Softcatala/whisper-ctranslate2) ⭐ 1,377 | 🐛 13 | 🌐 Python | 📅 2026-11-22 - A Whisper CLI client compatible with the original OpenAI client, using CTranslate2 for faster inference. [#opensource](https://github.com/Softcatala/whisper-ctranslate2) ⭐ 1,377 | 🐛 13 | 🌐 Python | 📅 2026-11-22
 * [Wispr Flow](https://wisprflow.ai/) - Flow makes writing quick with seamless voice dictation for any application on your computer.
 * [Parakeet](https://huggingface.co/collections/nvidia/parakeet-asr-659711f49d1469e51546e021) - A family of open speech recognition models by NVIDIA, including streaming and multilingual variants. #opensource
 
@@ -449,10 +449,10 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ## Learning resources
 
-* [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) ⭐ 80,442 | 🐛 299 | 🌐 MDX | 📅 2026-03-11 - Guide and resources for prompt engineering.
-* [OpenAI Cookbook](https://github.com/openai/openai-cookbook) ⭐ 77,561 | 🐛 379 | 🌐 Jupyter Notebook | 📅 2026-11-25 - Examples and guides for using the OpenAI API.
+* [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) ⭐ 80,472 | 🐛 299 | 🌐 MDX | 📅 2026-03-11 - Guide and resources for prompt engineering.
+* [OpenAI Cookbook](https://github.com/openai/openai-cookbook) ⭐ 77,572 | 🐛 379 | 🌐 Jupyter Notebook | 📅 2026-11-25 - Examples and guides for using the OpenAI API.
 * [Anthropic courses](https://github.com/anthropics/courses) ⚠️ Archived - Anthropic's educational courses.
-* [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) - Interactive visualization of how transformer-based LLMs work, running a live GPT-2 model in the browser. [#opensource](https://github.com/poloclub/transformer-explainer) ⭐ 9,233 | 🐛 23 | 🌐 JavaScript | 📅 2026-06-06
+* [Transformer Explainer](https://poloclub.github.io/transformer-explainer/) - Interactive visualization of how transformer-based LLMs work, running a live GPT-2 model in the browser. [#opensource](https://github.com/poloclub/transformer-explainer) ⭐ 9,237 | 🐛 23 | 🌐 JavaScript | 📅 2026-06-06
 * [AnimatedLLM](https://animatedllm.github.io/) - Interactive visualizations explaining how large language models work. [#opensource](https://github.com/kasnerz/animated-llm) ⭐ 29 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-12
 * [Learn Prompting](https://learnprompting.org/) - A free, open source course on communicating with artificial intelligence.
 * [ChatGPT prompt engineering for developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) - A short course by Isa Fulford (OpenAI) and Andrew Ng (DeepLearning.AI).
@@ -467,13 +467,13 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ## More lists
 
-* [Open LLMs](https://github.com/eugeneyan/open-llms) ⭐ 12,882 | 🐛 12 | 📅 2025-02-13 - A list of open LLMs available for commercial use.
-* [The Generative AI Landscape](https://github.com/ai-collection/ai-collection) ⭐ 9,295 | 🐛 30 | 📅 2026-11-27 - A Collection of Awesome Generative AI Applications.
-* [Generative Deep Art](https://github.com/filipecalegario/awesome-generative-ai) ⭐ 3,580 | 🐛 446 | 📅 2025-12-18 - A curated list of generative deep learning tools, works, models, etc. for artistic uses, by [@filipecalegario](https://github.com/filipecalegario/).
+* [Open LLMs](https://github.com/eugeneyan/open-llms) ⭐ 12,885 | 🐛 12 | 📅 2025-02-13 - A list of open LLMs available for commercial use.
+* [The Generative AI Landscape](https://github.com/ai-collection/ai-collection) ⭐ 9,298 | 🐛 31 | 📅 2026-11-27 - A Collection of Awesome Generative AI Applications.
+* [Generative Deep Art](https://github.com/filipecalegario/awesome-generative-ai) ⭐ 3,581 | 🐛 452 | 📅 2025-12-18 - A curated list of generative deep learning tools, works, models, etc. for artistic uses, by [@filipecalegario](https://github.com/filipecalegario/).
 * [Molecular design](https://github.com/AspirinCode/papers-for-molecular-design-using-DL) ⭐ 954 | 🐛 0 | 📅 2026-11-29 - List of molecular design using Generative AI and Deep Learning.
-* [Awesome AI Market Maps](https://github.com/joylarkin/Awesome-AI-Market-Maps) ⭐ 356 | 🐛 4 | 🌐 Python | 📅 2026-11-16 - A curated list of AI market maps from 2026, 2025, and 2024, by [Joy Larkin](https://twitter.com/joy).
+* [Awesome AI Market Maps](https://github.com/joylarkin/Awesome-AI-Market-Maps) ⭐ 356 | 🐛 5 | 🌐 Python | 📅 2026-11-16 - A curated list of AI market maps from 2026, 2025, and 2024, by [Joy Larkin](https://twitter.com/joy).
 * [Awesome RAG Production](https://github.com/Yigtwxx/Awesome-RAG-Production) ⭐ 300 | 🐛 2 | 🌐 Python | 📅 2026-11-14 - A curated list of tools and resources for building production RAG systems.
-* [Awesome Music AI](https://github.com/steven2358/awesome-music-ai) ⭐ 7 | 🐛 15 | 📅 2026-11-09 - A curated list of AI tools for music composition, generation, and analysis.
+* [Awesome Music AI](https://github.com/steven2358/awesome-music-ai) ⭐ 7 | 🐛 16 | 📅 2026-11-09 - A curated list of AI tools for music composition, generation, and analysis.
 * [Tools and Resources for AI Art](https://pharmapsychotic.com/tools.html) - A large list of Google Colab notebooks for generative AI, by [@pharmapsychotic](https://twitter.com/pharmapsychotic).
 * [The Generative AI Application Landscape](https://twitter.com/sonyatweetybird/status/1584580362339962880) - An infographic that maps the generative AI ecosystem, by [Sonya Huang](https://twitter.com/sonyatweetybird) of Sequoia Capital.
 * [Startups - @builtwithgenai](https://airtable.com/shr6nfE9FOHp17IjG/tblL3ekHZfkm3p6YT) - An Airtable list by [@builtwithgenai](https://twitter.com/builtwithgenai).
@@ -484,12 +484,12 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 
 ### Lists on ChatGPT
 
-* [Awesome ChatGPT Prompts](https://github.com/f/prompts.chat) ⭐ 178,851 | 🐛 103 | 🌐 MDX | 📅 2026-11-29 - A collection of prompt examples to be used with the ChatGPT model.
-* [Awesome ChatGPT](https://github.com/humanloop/awesome-chatgpt) ⭐ 8,203 | 🐛 166 | 📅 2025-10-15 - A curated list of awesome tools, demos, docs for ChatGPT and GPT-3, by [@jordn](https://github.com/jordn).
+* [Awesome ChatGPT Prompts](https://github.com/f/prompts.chat) ⭐ 178,957 | 🐛 103 | 🌐 MDX | 📅 2026-11-30 - A collection of prompt examples to be used with the ChatGPT model.
+* [Awesome ChatGPT](https://github.com/humanloop/awesome-chatgpt) ⭐ 8,202 | 🐛 168 | 📅 2025-10-15 - A curated list of awesome tools, demos, docs for ChatGPT and GPT-3, by [@jordn](https://github.com/jordn).
 * [Awesome ChatGPT](https://github.com/sindresorhus/awesome-chatgpt) ⭐ 6,515 | 🐛 6 | 📅 2026-11-15 - Another awesome list for ChatGPT.
-* [ChatGPT Prompts for Data Science](https://github.com/travistangvh/ChatGPT-Data-Science-Prompts) ⭐ 1,630 | 🐛 1 | 📅 2023-12-28 - A repository of useful data science prompts for ChatGPT.
+* [ChatGPT Prompts for Data Science](https://github.com/travistangvh/ChatGPT-Data-Science-Prompts) ⭐ 1,631 | 🐛 1 | 📅 2023-12-28 - A repository of useful data science prompts for ChatGPT.
 * [FlowGPT](https://flowgpt.com/) - Amplify your workflow with the best prompts.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
